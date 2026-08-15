@@ -1,0 +1,72 @@
+import { use, useState } from "react";
+function HomePage({tasks ,setTasks}){
+  const [input ,setInput] = useState("");
+
+  const [editId , setEditId] = useState(null);
+  const [editTask , setEditTask] = useState('');
+
+
+  const handleAdd = () => {
+    if (input.trim() === ""){
+      return
+    }
+
+    const newTask = {
+      id: Date.now(),
+      text : input,
+      completed : false
+    }
+
+    setTasks([...tasks,newTask]);
+    setInput("");
+  
+  }
+  console.log(tasks)
+
+  function handleCLick(id){
+    const updatedTask = tasks.map((task)=>{
+      if(task.id === id){
+        return {...task , completed : !task.completed}
+      }
+      return task
+
+     } )
+    setTasks(updatedTask);}
+
+
+  function handleDelete(id){
+    const updatedTask = tasks.filter((task)=>{
+      return task.id !== id ;
+    
+
+    })
+    setTasks(updatedTask);}
+
+
+
+ 
+
+  return (
+    <>
+    <h1>home page</h1>
+    <input type="text" value = {input} onChange={(e)=>{setInput(e.target.value)}}/>
+    <button onClick={handleAdd}>add</button>
+    <ul>
+      {tasks.map((task) => (
+         <li key = {task.id} 
+         style={{
+          textDecoration: task.completed ? "line-through" : "none",
+          cursor: "pointer"
+        }}
+        ><span onClick={()=>{handleCLick(task.id)}} >{task.text}</span><button></button>✏<button onClick={()=>{handleDelete(task.id)}}>❌</button></li>
+      ))
+       
+      }
+    </ul>
+    </>
+  
+  )
+}
+
+export default HomePage
+

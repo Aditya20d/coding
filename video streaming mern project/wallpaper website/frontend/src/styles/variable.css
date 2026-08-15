@@ -1,0 +1,28 @@
+
+:root {
+
+  /* Colors */
+  --primary: #7c3aed;
+  --secondary: #06b6d4;
+
+  --bg: #0f172a;
+  --surface: #1e293b;
+
+  --text: #ffffff;
+  --text-muted: #94a3b8;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --shadow:
+    0 4px 12px rgba(0,0,0,0.25);
+
+  /* Container */
+  --container-width: 1200px;
+
+  /* Transition */
+  --transition: 0.3s ease;
+}

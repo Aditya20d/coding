@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+
+  <!-- boxicons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+
+</head>
+<body>
+  <!-- header design -->
+  <header class="header">
+    <a href="Portfolio" class="logo">Portfolio</a>
+
+    <i class='bx  bx-menu'id='menu-icon'  ></i> 
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#members">Members</a>
+     
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello , we're</h3>
+      <h1>Code Catalyst</h1>
+      <p>Every line of code tells a story. We are Code Catalyst, a team of 4, crafting projects that inspire, challenge, and spark change.</p>
+    </div>
+    <div class="home-image">
+      <img src="images/Team.png">
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="images/Team.png" alt="About our team">
+    </div>
+  
+    <div class="about-content">
+      <h2 class="heading">About <span>Us</span></h2>
+      <h3>We are Code Catalyst</h3>
+      <p>
+        We are a passionate team of developers and innovators, coming together 
+        to build creative solutions at hackathons. With skills spanning 
+        <strong>web development, design, and problem-solving</strong>, we aim 
+        to push boundaries and create impactful digital experiences.
+      </p>
+  
+      <!-- Hidden text -->
+      <p class="more-text">
+        Our team consists of 3 talented developers and 1 designer, each bringing 
+        unique skills to the table. We thrive on collaboration, creativity, and 
+        the spirit of innovation. Hackathons are not just competitions for us, 
+        but opportunities to learn, build, and grow together.
+      </p>
+  
+      <button class="btn" id="read-more-btn">Read More</button>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2 class="heading">Our <span>Projects</span></h2>
+  
+    <div class="project-container">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img src="images/flappybird.png" alt="Flappy Bird Game">
+        <div class="project-info">
+          <h3>Flappy Bird Game</h3>
+          <p class="project-desc">
+            A simple clone of the popular Flappy Bird game built with HTML, CSS, and JavaScript.
+          </p>
+
+          <button class="read-more">Read More</button>
+          
+          <p class="hidden-text">
+            The game includes physics-based controls, obstacle generation, scoring, and restart features.
+          </p>
+          
+        </div>
+      </div>
+  
+      <!-- Hidden Project Example -->
+      <div class="project-card hidden">
+        <img src="images/demo.png" alt="Demo Project">
+        <div class="project-info">
+          <h3>Demo Project</h3>
+          <p class="project-desc">
+            This is another demo project placeholder. Add details here.
+          </p>
+          <button class="read-more">Read More</button>
+          <p class="hidden-text">
+            Detailed description of the demo project will go here when needed.
+          </p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Show More Button -->
+    <div class="show-more-container">
+      <button id="show-more">Show More</button>
+    </div>
+  </section>
+
+
+  <section class="members" id="members">
+    <h2 class="heading">Meet Our <span>Team</span></h2>
+    <p class="subheading">We are <strong>Code Analyst</strong> — passionate developers building creative solutions.</p>
+  
+    <div class="member-container">
+  
+      <!-- Team Leader -->
+      <div class="member-card">
+        <img src="images/boy.png" alt="Arnav Verma">
+        <h3>Arnav Verma</h3>
+        <p class="role">Team Leader</p>
+        <p class="desc">A natural leader who guides the team with vision and strategy. Loves solving tough challenges.</p>
+        <div class="social-links">
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        
+      </div>
+  
+      <!-- Member 1 -->
+      <div class="member-card">
+        <img src="images/boy.png" alt="Aditya Passi">
+        <h3>Aditya Passi</h3>
+        <p class="role">Developer</p>
+        <p class="desc">A creative thinker who enjoys coding, problem-solving, and learning new technologies.</p>
+        <div class="social-links">
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        
+      </div>
+  
+      <!-- Member 2 -->
+      <div class="member-card">
+        <img src="images/boy.png" alt="Aryan Singh">
+        <h3>Aryan Singh</h3>
+        <p class="role">Frontend Engineer</p>
+        <p class="desc">Passionate about UI/UX and creating smooth, responsive web experiences.</p>
+        <div class="social-links">
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        
+      </div>
+  
+      <!-- Member 3 -->
+      <div class="member-card">
+        <img src="images/girl.png" alt="Angel Gogia">
+        <h3>Angel Gogia</h3>
+        <p class="role">Designer & Researcher</p>
+        <p class="desc">A detail-oriented designer with a knack for creativity and innovation.</p>
+        <div class="social-links">
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        
+      </div>
+  
+    </div>
+  </section>
+  
+  
+  
+  
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!--
+      viewport meta tag is the single most important tag for responsive design.
+      width=device-width: use the device's actual width, not 980px (old mobile default).
+      initial-scale=1.0: don't zoom in/out on load.
+      Without this, your mobile CSS breakpoints will not work correctly.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon: small icon in browser tab. /vite.svg is included by Vite's template. -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+    <!--
+      SEO: Description appears in Google search results below your page title.
+      Keep it under 160 characters. Be specific — vague descriptions hurt CTR.
+    -->
+    <meta
+      name="description"
+      content="Portfolio Showcase — a production-level React and Tailwind CSS application built with senior engineering practices."
+    />
+
+    <!--
+      Open Graph tags control how your page looks when shared on 
+      social media (Twitter, LinkedIn, Slack, etc.).
+      This is professional-level metadata that many devs forget.
+    -->
+    <meta property="og:title" content="Portfolio Showcase" />
+    <meta
+      property="og:description"
+      content="Production-level React + Tailwind CSS application."
+    />
+    <meta property="og:type" content="website" />
+
+    <!--
+      The title tag is the #1 on-page SEO signal.
+      It also appears in the browser tab and in bookmarks.
+      Each page should override this with React Helmet or similar — 
+      but this is the default fallback.
+    -->
+    <title>Portfolio Showcase</title>
+  </head>
+
+  <body>
+    <!--
+      id="root" is the mount point for React.
+      React will inject the entire application inside this div.
+      
+      Why <div> and not <body>? Mounting to <body> directly can cause
+      issues with browser extensions that also manipulate the body.
+      Using a dedicated root div is the universally accepted convention.
+    -->
+    <div id="root"></div>
+
+    <!--
+      type="module" tells the browser this is an ES Module.
+      Vite uses native browser ESM in development for near-instant HMR.
+      In production, Vite bundles this with Rollup for compatibility.
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
